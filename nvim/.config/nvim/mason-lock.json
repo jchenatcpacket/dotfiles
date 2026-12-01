@@ -1,17 +1,17 @@
 {
-  "cspell": "10.4.1",
+  "cspell": "10.5.2",
   "docker-compose-language-service": "1.0.0",
   "dockerfile-language-server": "0.15.0",
-  "gh-actions-language-server": "0.3.61",
+  "gh-actions-language-server": "0.3.62",
   "gofumpt": "v0.12.0",
   "goimports-reviser": "v3.13.2",
-  "gopls": "v0.23.0",
+  "gopls": "v0.24.0",
   "lua-language-server": "3.19.2",
   "nixfmt": "v1.5.0",
-  "prettier": "3.9.10",
+  "prettier": "3.10.1",
   "prettierd": "0.29.0",
   "pyright": "1.1.414",
-  "rust-analyzer": "2026-11-09",
+  "rust-analyzer": "2026-11-23",
   "stylua": "v2.6.0",
-  "typescript-language-server": "6.0.3"
+  "typescript-language-server": "6.1.0"
 }
