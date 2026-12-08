@@ -18,10 +18,10 @@ return {
 		vim.keymap.set("n", "<leader>hB", function()
 			gitsigns.blame_line({ full = true })
 		end, { desc = "gitsigns line blame" })
-		vim.keymap.set("n", "]h", function()
+		vim.keymap.set("n", "]c", function()
 			gitsigns.nav_hunk("next")
 		end, { desc = "gitsigns next hunk" })
-		vim.keymap.set("n", "[h", function()
+		vim.keymap.set("n", "[c", function()
 			gitsigns.nav_hunk("prev")
 		end, { desc = "gitsigns prev hunk" })
 	end,
