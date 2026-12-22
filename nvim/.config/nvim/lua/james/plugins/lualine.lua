@@ -10,12 +10,6 @@ return {
 				section_separators = { left = "", right = "" },
 				disabled_filetypes = {
 					statusline = {},
-					winbar = {
-						"snacks_terminal",
-						"snacks_layout_box",
-						"opencode",
-						"opencode_output",
-					},
 					"snacks_layout_box",
 					"trouble",
 					"neo-tree",
@@ -80,39 +74,6 @@ return {
 					},
 				},
 				lualine_b = {},
-				lualine_c = {},
-				lualine_x = {},
-				lualine_y = {},
-				lualine_z = {},
-			},
-			winbar = {
-				lualine_a = {},
-				lualine_b = {},
-				lualine_c = {
-					{
-						"filetype",
-						colored = true, -- Displays filetype icon in color if set to true
-						icon_only = false, -- Display only an icon for filetype
-						icon = { align = "left" }, -- Display filetype icon on the right hand side
-					},
-					{ "filename", newfile_status = true, path = 3 },
-				},
-				lualine_x = {},
-				lualine_y = {},
-				lualine_z = {},
-			},
-
-			inactive_winbar = {
-				lualine_a = {},
-				lualine_b = {
-					{
-						"filetype",
-						colored = true, -- Displays filetype icon in color if set to true
-						icon_only = false, -- Display only an icon for filetype
-						icon = { align = "left" }, -- Display filetype icon on the right hand side
-					},
-					{ "filename", newfile_status = true, path = 3 },
-				},
 				lualine_c = {},
 				lualine_x = {},
 				lualine_y = {},

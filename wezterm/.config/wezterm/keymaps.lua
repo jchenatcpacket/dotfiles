@@ -17,6 +17,11 @@ function M.apply_to_config(config)
 
 	config.keys = {
 		{
+			key = "Enter",
+			mods = "SHIFT",
+			action = wezterm.action.SendString("\x1b[13;2u"),
+		},
+		{
 			key = "s",
 			mods = "CTRL|SHIFT",
 			action = wezterm.action.Search("CurrentSelectionOrEmptyString"),
