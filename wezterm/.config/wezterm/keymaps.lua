@@ -17,20 +17,26 @@ function M.apply_to_config(config)
 
 	config.keys = {
 		{
+			key = "Enter",
+			mods = "SHIFT",
+			action = wezterm.action.SendString("\x1b[13;2u"),
+		},
+		{
 			key = "s",
 			mods = "CTRL|SHIFT",
 			action = wezterm.action.Search("CurrentSelectionOrEmptyString"),
 		},
 		{
-			key = "c",
-			mods = "CTRL|SHIFT",
+			key = "y",
+			mods = "CTRL",
 			action = wezterm.action.CopyTo("Clipboard"),
 		},
 		{
 			key = "v",
-			mods = "CTRL|SHIFT",
+			mods = "CTRL",
 			action = wezterm.action.PasteFrom("Clipboard"),
 		},
+		{ key = "v", mods = "LEADER", action = wezterm.action.ActivateCopyMode },
 		{
 			key = "LeftArrow",
 			mods = "LEADER",
