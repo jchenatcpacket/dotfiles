@@ -5,6 +5,14 @@ return {
 		require("auto-session").setup({
 			git_use_branch_name = true,
 			git_auto_restore_on_branch_change = true,
+			-- don't persist the nvim-tree sidebar into sessions
+			pre_save_cmds = {
+				function()
+					if package.loaded["nvim-tree"] then
+						require("nvim-tree.api").tree.close_in_all_tabs()
+					end
+				end,
+			},
 			suppressed_dirs = { "~/", "~/Projects", "~/Downloads", "/" },
 			session_lens = {
 				picker = "fzf",

@@ -13,6 +13,7 @@ return {
 			opencode_output = true,
 			trouble = true,
 			["neo-tree"] = true,
+			NvimTree = true,
 			["grug-far"] = true,
 			["grug-far-history"] = true,
 			["grug-far-help"] = true,
